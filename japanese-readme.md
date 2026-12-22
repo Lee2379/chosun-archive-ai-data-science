@@ -239,7 +239,6 @@ AIによる検出とメタデータ整備によって、新聞スキャン内の
 - 世宗図書の制度: [KPIPAの2025年事業・配布に関する発表](https://www.kpipa.or.kr/p/g1_5/971?page=1&sod=desc&sop=and&sst=wr_datetime)
 - メタデータセットDOI: [10.7910/DVN/DFVZWE](https://doi.org/10.7910/DVN/DFVZWE)
 - 抽出FPCデータセットDOI: [10.7910/DVN/KTF1HP](https://doi.org/10.7910/DVN/KTF1HP)
-- YOLOv5_FPC検出器のColabスクリプト: [Google Colab](https://colab.research.google.com/drive/1qnCKaUGUTF5vSRdPc7DI6y7b05P8yuQ?usp=sharing)
 
 ## 詳細ドキュメント
 
