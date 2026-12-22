@@ -61,7 +61,9 @@ The article reports that the restoration began as a Chosun Ilbo Media Institute 
 
 The project also connected to book/IP business output through the publication of *Meongteongguri*, where I participated as a co-author. This is useful business evidence because it shows that the data science and AI pipeline did not stop at model development; it supported content discovery, archive restoration, service value, and downstream IP/business use.
 
-For public documentation safety, this repository mentions the book as a business-impact outcome without redistributing book images or interior pages.
+The [English case study](../README.md#commercial-publication-from-archive-content-to-a-book) and [Japanese case study](../japanese-readme.md#商業出版アーカイブ資料から販売される書籍へ) include the book cover, author-supplied publication promotional material, and a screenshot of the official **2025 Sejong Books General Reading** selection list. The publication material connects analysis of 47,777 archive images to 744 restored installments and the resulting commercial book. The selection screenshot identifies the book, publisher, ISBN, and co-authors.
+
+Sejong Books is a KPIPA publishing-support program that selects books through expert review and supports their purchase and distribution to libraries. See the [official 2025 selection announcement](https://kpipa.or.kr/p/g1_2/1976?page=1&sca=%EA%B2%B0%EA%B3%BC%EA%B3%B5%EA%B3%A0) and [program explanation](https://www.kpipa.or.kr/p/g1_5/971?page=1&sod=desc&sop=and&sst=wr_datetime).
 
 ## Professional Impact
 
