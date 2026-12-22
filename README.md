@@ -201,14 +201,10 @@ The broader project also produced **the commercially published book *Meongteongg
 
 The publication material below explicitly connects **analysis of 47,777 archive images** with the recovery of **744 installments** and their presentation with modern-language explanations and historical annotations. This shows how the AI and data work supported a product readers can buy: detection made the source material discoverable, editorial restoration and interpretation made it readable, and publishing brought it to the book market. The promotional material also names me, **Seojoon Lee (이서준)**, among the book's co-authors.
 
-<details>
-<summary><strong>View the publication material: from archive analysis to a commercial book</strong></summary>
-
 <img src="assets/meongteongguri-publication-promo.png" alt="Meongteongguri publication material showing the commercial book, co-authors, restored cartoons with modern-language explanations and historical annotations, and analysis of 47,777 archive images" width="640">
 
 *Publication material supplied by the author. It illustrates the research-to-product connection, including 744 restored installments and the 47,777-image analysis.*
 
-</details>
 
 ### 2025 Sejong Books Selection
 
