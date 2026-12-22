@@ -237,7 +237,6 @@ The research was conducted as a KAIST master's R&D industry project with Chosun 
 - About Sejong Books: [KPIPA's 2025 program and distribution announcement](https://www.kpipa.or.kr/p/g1_5/971?page=1&sod=desc&sop=and&sst=wr_datetime)
 - Metadata dataset DOI: [10.7910/DVN/DFVZWE](https://doi.org/10.7910/DVN/DFVZWE)
 - Extracted FPC dataset DOI: [10.7910/DVN/KTF1HP](https://doi.org/10.7910/DVN/KTF1HP)
-- YOLOv5_FPC Detector Colab script: [Google Colab](https://colab.research.google.com/drive/1qnCKaUGUTF5vSRdPc7DI6y7b05P8yuQ?usp=sharing)
 
 ## Detailed Documentation
 
