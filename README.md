@@ -24,7 +24,7 @@ The business value came from making previously buried content usable. The detect
 | A commercial publishing product | *Meongteongguri* was published by **The Soup (더숲)** on **December 31, 2024**; the [book listing](https://www.yes24.com/product/goods/136557329) identifies me among its co-authors. |
 | Recognition and a route to library distribution | The book appears in the [official 2025 Sejong Books General Reading selection](https://kpipa.or.kr/p/g1_2/1976?page=1&sca=%EA%B2%B0%EA%B3%BC%EA%B3%B5%EA%B3%A0), in **History / Geography / Tourism**. The program supports purchases and distribution of selected books to libraries. |
 
-[See the service screenshots, book cover, and Sejong Books explanation below.](#publication-and-business-impact)
+[See the service screenshots, publication material, and official Sejong Books selection evidence below.](#publication-and-business-impact)
 
 ## 日本語概要
 
@@ -199,9 +199,24 @@ The broader project also produced **the commercially published book *Meongteongg
 
 *A published product that carries the archive project's results into the book market.*
 
+The publication material below explicitly connects **analysis of 47,777 archive images** with the recovery of **744 installments** and their presentation with modern-language explanations and historical annotations. This shows how the AI and data work supported a product readers can buy: detection made the source material discoverable, editorial restoration and interpretation made it readable, and publishing brought it to the book market. The promotional material also names me, **Seojoon Lee (이서준)**, among the book's co-authors.
+
+<details>
+<summary><strong>View the publication material: from archive analysis to a commercial book</strong></summary>
+
+<img src="assets/meongteongguri-publication-promo.png" alt="Meongteongguri publication material showing the commercial book, co-authors, restored cartoons with modern-language explanations and historical annotations, and analysis of 47,777 archive images" width="640">
+
+*Publication material supplied by the author. It illustrates the research-to-product connection, including 744 restored installments and the 47,777-image analysis.*
+
+</details>
+
 ### 2025 Sejong Books Selection
 
 ***Meongteongguri* was selected for the 2025 Sejong Books program, General Reading category (History / Geography / Tourism).** The title, ISBN, publisher, and co-authors appear in the list attached to the [official selection announcement](https://kpipa.or.kr/p/g1_2/1976?page=1&sca=%EA%B2%B0%EA%B3%BC%EA%B3%B5%EA%B3%A0).
+
+![Official 2025 Sejong Books General Reading selection list, page 7, highlighting Meongteongguri in History / Geography / Tourism with ISBN 9791194273080, The Soup publisher, and co-author Seojoon Lee](assets/meongteongguri-sejong-books-2025.png)
+
+*Official selection list, page 7, History / Geography / Tourism, entry 14. The highlighted row identifies the book, publisher, ISBN, and co-authors, including 이서준 (Seojoon Lee).*
 
 **What is Sejong Books?** It is a Korean national publishing-support program run by the **Publication Industry Promotion Agency of Korea (KPIPA)**. Expert reviewers select books, and the program supports their purchase and distribution to libraries and other reading institutions. For this project, selection adds external recognition and a route to institutional readership to an already published product. [KPIPA explains the program and distribution process in its 2025 announcement.](https://www.kpipa.or.kr/p/g1_5/971?page=1&sod=desc&sop=and&sst=wr_datetime)
 
