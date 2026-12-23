@@ -270,3 +270,9 @@ The research was conducted as a KAIST master's R&D industry project with Chosun 
 ## Japanese Summary
 
 Japanese version: [japanese-readme.md](japanese-readme.md).
+
+## Personal Reflection and Acknowledgments
+
+Seeing readers enjoy comics made accessible through this project was especially rewarding. It gave me a sense of pride and purpose to see data science and AI contribute to something people could read, enjoy, and connect with. The experience strengthened my motivation to turn technical work into meaningful content experiences and practical business value.
+
+I am grateful to my KAIST advisors and research collaborators, colleagues at Chosun Ilbo Media Institute, and the editorial, publishing, and service teams who contributed to the project. Their expertise and collaboration made it possible to connect research with a public service, a published book, and positive reader experiences. This project taught me the value of communicating across disciplines and working toward a shared goal.
