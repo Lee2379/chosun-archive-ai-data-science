@@ -195,11 +195,31 @@ For the media partner, the pipeline created a way to reuse its existing archive 
 
 The broader project also produced **the commercially published book *Meongteongguri* (멍텅구리)**, in which I participated as a co-author. Published by **The Soup (더숲)** on **December 31, 2024**, the book is available through [retail booksellers](https://www.yes24.com/product/goods/136557329) (ISBN **9791194273080**). The connection to business is concrete: archive discovery and restoration supplied material that could be edited and packaged as a publishing product for paying readers.
 
-<img src="assets/meongteongguri-book-ip-output.png" alt="Cover of Meongteongguri, the commercial book co-authored as an outcome of the archive project" width="420">
-
-*A published product that carries the archive project's results into the book market.*
-
 The research-to-product outcome depended on collaboration: AI detection made source material discoverable, editorial restoration and interpretation made it readable, and publishing and service teams brought the content to readers.
+
+The following publication materials show how recovered comics became a reader-facing book: product packaging, editorial features, character introductions, restored comic pages, and the connection between data analysis and the published content.
+
+<img src="assets/meongteongguri-publication-01-book.png" alt="Publication material 1: Book packaging and co-author credits, including Seojoon Lee (이서준)." width="560">
+
+*Book packaging and co-author credits, including Seojoon Lee (이서준).*
+
+<img src="assets/meongteongguri-publication-02-editorial-features.png" alt="Publication material 2: Editorial features: 744 restored installments with modern-language explanations and annotations." width="560">
+
+*Editorial features: 744 restored installments with modern-language explanations and annotations.*
+
+<img src="assets/meongteongguri-publication-03-characters.png" alt="Publication material 3: Character introductions that help readers become familiar with the comic and its recurring cast." width="560">
+
+*Character introductions that help readers become familiar with the comic and its recurring cast.*
+
+<img src="assets/meongteongguri-publication-04-restored-comics.png" alt="Publication material 4: An excerpt of restored comic pages alongside modern-language explanations." width="320">
+
+*An excerpt of restored comic pages alongside modern-language explanations.*
+
+<img src="assets/meongteongguri-publication-05-data-impact.png" alt="Publication material 5: Publication material connecting analysis of 47,777 newspaper images with 744 restored installments and the resulting reading experience." width="560">
+
+*Publication material connecting analysis of 47,777 newspaper images with 744 restored installments and the resulting reading experience.*
+
+*Publication materials supplied by the author, presented in the supplied order.*
 
 ### Positive Reader Reception: Ratings and Reviews
 
