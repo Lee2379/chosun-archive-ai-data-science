@@ -6,7 +6,7 @@ This work originated from an R&D industry project conducted with Chosun Ilbo Med
 
 This project was published as a first-author English journal paper:
 
-> Lee, S., Kim, B., & Jun, B. G. (2024). Automatic Detection of Four-Panel Cartoon in Large-Scale Korean Digitized Newspapers using Deep Learning. Journal of Open Humanities Data, 10:36, pp. 1-15. DOI: https://doi.org/10.5334/johd.205
+> (2024). Automatic Detection of Four-Panel Cartoon in Large-Scale Korean Digitized Newspapers using Deep Learning. Journal of Open Humanities Data, 10:36, pp. 1-15. DOI: https://doi.org/10.5334/johd.205
 
 The Journal of Open Humanities Data states that it is indexed in:
 
