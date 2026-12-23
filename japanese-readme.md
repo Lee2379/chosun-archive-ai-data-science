@@ -40,7 +40,7 @@
 
 本リポジトリは、KAIST修士課程在籍中にChosun Ilbo Media Instituteと実施した産学連携型AI研究開発プロジェクトと、その成果である第一著者英語論文を、専門的なケーススタディとして整理したものです。
 
-**Lee, S., Kim, B., & Jun, B. G. (2024). Automatic Detection of Four-Panel Cartoon in Large-Scale Korean Digitized Newspapers using Deep Learning. Journal of Open Humanities Data, 10:36. DOI: [10.5334/johd.205](https://doi.org/10.5334/johd.205).**
+**(2024). Automatic Detection of Four-Panel Cartoon in Large-Scale Korean Digitized Newspapers using Deep Learning. Journal of Open Humanities Data, 10:36. DOI: [10.5334/johd.205](https://doi.org/10.5334/johd.205).**
 
 本プロジェクトは、**KAIST修士課程在籍中にChosun Ilbo Media Instituteと実施した研究開発型の産学連携プロジェクト**です。東アジアにおける漫画コンテンツ需要の拡大を背景に、朝鮮日報は膨大な歴史新聞データベースに埋もれた四コマ漫画を発見し、アーカイブを活用した新たなビジネスおよびサービスの可能性を探る必要がありました。しかし、対象コンテンツは非構造化された新聞スキャン画像内に埋め込まれており、人手でもプログラムでも検出が困難であったため、どこから着手すべきかが明確ではありませんでした。
 
@@ -201,9 +201,9 @@ AIによる検出とメタデータ整備によって、新聞スキャン内の
 
 以下の書籍紹介資料では、装丁、編集上の特徴、登場人物の紹介、復元漫画の紙面、そしてデータ分析と出版物のつながりを、提供された順序で紹介します。技術的な成果を、読者が親しみ、楽しめる商品へと展開した過程を示しています。
 
-<img src="assets/meongteongguri-publication-01-book.png" alt="書籍紹介資料1：書籍の装丁と共著者表記。イ・ソジュン（이서준／Seojoon Lee）の氏名も確認できます。" width="560">
+<img src="assets/meongteongguri-publication-01-book.png" alt="書籍紹介資料1：書籍の装丁と出版情報。" width="560">
 
-*書籍の装丁と共著者表記。イ・ソジュン（이서준／Seojoon Lee）の氏名も確認できます。*
+*書籍の装丁と出版情報。*
 
 <img src="assets/meongteongguri-publication-02-editorial-features.png" alt="書籍紹介資料2：復元された744話に現代語の説明や注釈を加えた、書籍の編集上の特徴。" width="560">
 
@@ -213,7 +213,7 @@ AIによる検出とメタデータ整備によって、新聞スキャン内の
 
 *読者が作品や登場人物に親しめるように構成されたキャラクター紹介。*
 
-<img src="assets/meongteongguri-publication-04-restored-comics.png" alt="書籍紹介資料4：復元漫画と現代語による説明を並べた紙面の抜粋。" width="320">
+<img src="assets/meongteongguri-publication-04-restored-comics.png" alt="書籍紹介資料4：復元漫画と現代語による説明を並べた紙面の抜粋。" width="500">
 
 *復元漫画と現代語による説明を並べた紙面の抜粋。*
 
@@ -249,9 +249,9 @@ AIによる検出とメタデータ整備によって、新聞スキャン内の
 
 **『Meongteongguri』は、2025年世宗図書の教養部門（歴史・地理・観光分野）に選定されました。** [公式の選定結果](https://kpipa.or.kr/p/g1_2/1976?page=1&sca=%EA%B2%B0%EA%B3%BC%EA%B3%B5%EA%B3%A0)に添付された一覧に、書名、ISBN、出版社、共著者が掲載されています。
 
-![2025年世宗図書教養部門の公式選定一覧7ページ。歴史・地理・観光分野のMeongteongguri、ISBN 9791194273080、出版社더숲、共著者이서준を強調表示](assets/meongteongguri-sejong-books-2025.png)
+![2025年世宗図書教養部門の公式選定一覧7ページ。歴史・地理・観光分野のMeongteongguri、ISBN 9791194273080、出版社더숲、選定対象書籍を強調表示](assets/meongteongguri-sejong-books-2025.png)
 
-*公式選定一覧7ページ、歴史・地理・観光分野の14番。赤枠の行に書名、出版社、ISBN、共著者が記載され、이서준（イ・ソジュン）の氏名も確認できます。*
+*公式選定一覧7ページ、歴史・地理・観光分野の14番。赤枠の行に書名、出版社、ISBN、共著者が記載されています。*
 
 **世宗図書とは？** 韓国の韓国出版文化産業振興院（KPIPA）が実施する出版支援事業です。専門家の審査で図書を選び、選定図書の購入と図書館などへの配布を支援します。本プロジェクトにとっては、刊行済みの書籍が外部評価を受け、図書館などの読者にも届く経路につながったことを示します。[制度と配布方法はKPIPAの2025年発表で確認できます。](https://www.kpipa.or.kr/p/g1_5/971?page=1&sod=desc&sop=and&sst=wr_datetime)
 

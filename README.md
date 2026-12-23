@@ -40,7 +40,7 @@ KAISTとChosun Ilbo Media InstituteによるR&D産学連携プロジェクトと
 
 This repository presents a professional case study of my first-author English journal publication and the underlying R&D industry AI project conducted with Chosun Ilbo Media Institute during my master's program at KAIST.
 
-**Lee, S., Kim, B., & Jun, B. G. (2024). Automatic Detection of Four-Panel Cartoon in Large-Scale Korean Digitized Newspapers using Deep Learning. Journal of Open Humanities Data, 10:36. DOI: [10.5334/johd.205](https://doi.org/10.5334/johd.205).**
+**(2024). Automatic Detection of Four-Panel Cartoon in Large-Scale Korean Digitized Newspapers using Deep Learning. Journal of Open Humanities Data, 10:36. DOI: [10.5334/johd.205](https://doi.org/10.5334/johd.205).**
 
 The project was conducted as an **R&D industry collaboration with Chosun Ilbo Media Institute during my master's program at KAIST**. The business challenge was driven by rising demand for cartoon content in East Asia: Chosun Ilbo wanted to explore new archive-based business and service opportunities by finding four-panel cartoons hidden inside its massive historical newspaper database, but the starting point was unclear because the target content was embedded in unstructured scanned pages and difficult to detect manually or programmatically. I owned the full workflow: clarifying the ambiguous business/research problem, collecting and labeling FPC training data, fine-tuning and evaluating YOLOv5_FPC, running large-scale detection, curating the metadata/database, building a reusable detector script, and communicating the result through a first-author publication.
 
@@ -199,9 +199,9 @@ The research-to-product outcome depended on collaboration: AI detection made sou
 
 The following publication materials show how recovered comics became a reader-facing book: product packaging, editorial features, character introductions, restored comic pages, and the connection between data analysis and the published content.
 
-<img src="assets/meongteongguri-publication-01-book.png" alt="Publication material 1: Book packaging and co-author credits, including Seojoon Lee (이서준)." width="560">
+<img src="assets/meongteongguri-publication-01-book.png" alt="Publication material 1: Book packaging and publication details." width="560">
 
-*Book packaging and co-author credits, including Seojoon Lee (이서준).*
+*Book packaging and publication details.*
 
 <img src="assets/meongteongguri-publication-02-editorial-features.png" alt="Publication material 2: Editorial features: 744 restored installments with modern-language explanations and annotations." width="560">
 
@@ -211,9 +211,9 @@ The following publication materials show how recovered comics became a reader-fa
 
 *Character introductions that help readers become familiar with the comic and its recurring cast.*
 
-<img src="assets/meongteongguri-publication-04-restored-comics.png" alt="Publication material 4: An excerpt of restored comic pages alongside modern-language explanations." width="320">
+<img src="assets/meongteongguri-publication-04-restored-comics.png" alt="Publication material 4: Restored comic content alongside modern-language explanations (excerpt)." width="500">
 
-*An excerpt of restored comic pages alongside modern-language explanations.*
+*Restored comic content alongside modern-language explanations (excerpt).*
 
 <img src="assets/meongteongguri-publication-05-data-impact.png" alt="Publication material 5: Publication material connecting analysis of 47,777 newspaper images with 744 restored installments and the resulting reading experience." width="560">
 
@@ -247,9 +247,9 @@ These reader responses add a public-facing dimension to the project's business i
 
 ***Meongteongguri* was selected for the 2025 Sejong Books program, General Reading category (History / Geography / Tourism).** The title, ISBN, publisher, and co-authors appear in the list attached to the [official selection announcement](https://kpipa.or.kr/p/g1_2/1976?page=1&sca=%EA%B2%B0%EA%B3%BC%EA%B3%B5%EA%B3%A0).
 
-![Official 2025 Sejong Books General Reading selection list, page 7, highlighting Meongteongguri in History / Geography / Tourism with ISBN 9791194273080, The Soup publisher, and co-author Seojoon Lee](assets/meongteongguri-sejong-books-2025.png)
+![Official 2025 Sejong Books General Reading selection list, page 7, highlighting Meongteongguri in History / Geography / Tourism with ISBN 9791194273080, The Soup publisher, and publication details](assets/meongteongguri-sejong-books-2025.png)
 
-*Official selection list, page 7, History / Geography / Tourism, entry 14. The highlighted row identifies the book, publisher, ISBN, and co-authors, including 이서준 (Seojoon Lee).*
+*Official selection list, page 7, History / Geography / Tourism, entry 14. The highlighted row identifies the book, publisher, ISBN, and co-authors.*
 
 **What is Sejong Books?** It is a Korean national publishing-support program run by the **Publication Industry Promotion Agency of Korea (KPIPA)**. Expert reviewers select books, and the program supports their purchase and distribution to libraries and other reading institutions. For this project, selection adds external recognition and a route to institutional readership to an already published product. [KPIPA explains the program and distribution process in its 2025 announcement.](https://www.kpipa.or.kr/p/g1_5/971?page=1&sod=desc&sop=and&sst=wr_datetime)
 

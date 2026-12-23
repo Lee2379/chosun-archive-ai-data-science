@@ -3,25 +3,13 @@ title: "Business-Driven AI and Data Science for the Large-Scale Chosun Ilbo Arch
 message: "If you reference this technical case study or the underlying research, please cite the published first-author journal paper."
 type: software
 authors:
-  - family-names: Lee
-    given-names: Seojoon
-  - family-names: Kim
-    given-names: Byungjun
-  - family-names: Jun
-    given-names: Bong Gwan
+  - name: "Repository contributors"
 date-released: "2024"
 repository-code: "https://github.com/Lee2379/chosun-archive-ai-data-science"
 abstract: "A public technical case study of an end-to-end KAIST and Chosun Ilbo Media Institute R&D industry project that connected computer vision, large-scale archive data curation, public service value, and publication impact."
 preferred-citation:
   type: article
   title: "Automatic Detection of Four-Panel Cartoon in Large-Scale Korean Digitized Newspapers using Deep Learning"
-  authors:
-    - family-names: Lee
-      given-names: Seojoon
-    - family-names: Kim
-      given-names: Byungjun
-    - family-names: Jun
-      given-names: Bong Gwan
   year: 2024
   journal: "Journal of Open Humanities Data"
   volume: 10
