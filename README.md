@@ -206,6 +206,28 @@ The publication material below explicitly connects **analysis of 47,777 archive 
 *Publication material supplied by the author. It illustrates the research-to-product connection, including 744 restored installments and the 47,777-image analysis.*
 
 
+### Positive Reader Reception: Ratings and Reviews
+
+Readers also responded positively to the commercially published *Meongteongguri*. The supplied screenshots from the [YES24 book page](https://www.yes24.com/product/goods/136557329) show a **9.8 / 10.0 reader rating** and selected reviews highlighting the restored cartoons' enjoyment, readability, and historical interest.
+
+The featured comments describe the century-old cartoons as unexpectedly engaging and easy to read, appreciate the care involved in preparing the book, and highlight the pleasure of discovering the language and everyday life of the period. The longer reviews also point to the cartoons' emotional resonance and their ability to connect readers with cultural details from a century ago.
+
+<img src="assets/meongteongguri-reader-rating-overview.png" alt="YES24 reader-rating overview for Meongteongguri showing 9.8 out of 10.0 and selected short reader comments" width="960">
+
+*Rating overview and short reader comments, including appreciation for readability and the care behind the publication.*
+
+<img src="assets/meongteongguri-reader-review-resonance.png" alt="YES24 reader review titled Four-panel cartoons that leave a deep impression, dated December 23, 2024, with a five-star rating" width="960">
+
+*A five-star review titled "Four-panel cartoons that leave a deep impression" (December 23, 2024). The reader describes enjoying the book after initially purchasing it as a collectible restoration of century-old cartoons.*
+
+<img src="assets/meongteongguri-reader-review-historical-life.png" alt="YES24 reader review about enjoying the language and everyday life of a century ago, dated January 10, 2025, with a five-star rating" width="960">
+
+*A five-star review highlighting the pleasure of discovering the language and everyday life of a century ago (January 10, 2025), including historical expressions encountered through the cartoons.*
+
+These reader responses add a public-facing dimension to the project's business impact: recovered archive material became a published product that contemporary readers could discover, enjoy, and engage with. They provide qualitative evidence of reader interest alongside the project's technical outputs, public archive service, and commercial publication.
+
+*Source: YES24; screenshots supplied by the author. The rating reflects the supplied screenshot, and the reviews are selected examples of reader feedback.*
+
 ### 2025 Sejong Books Selection
 
 ***Meongteongguri* was selected for the 2025 Sejong Books program, General Reading category (History / Geography / Tourism).** The title, ISBN, publisher, and co-authors appear in the list attached to the [official selection announcement](https://kpipa.or.kr/p/g1_2/1976?page=1&sca=%EA%B2%B0%EA%B3%BC%EA%B3%B5%EA%B3%A0).
