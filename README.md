@@ -93,7 +93,7 @@ I led the technical and analytical work across the full lifecycle:
 
 > **担当範囲:** 曖昧なビジネス課題の具体化、学習データ作成、ラベリング、YOLOv5 fine-tuning、AIモデル評価、大規模検出、メタデータ/DB構築、検出スクリプト開発、論文執筆・可視化までを一貫して担当しました。
 
-![Author contribution statement](assets/author-contribution.jpg)
+![Author contribution statement](assets/author-contribution.png)
 
 ## Delivery flow
 
