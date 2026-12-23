@@ -32,7 +32,7 @@
 
 本プロジェクトでは、課題定義、データ収集、ラベリング、AIモデル学習、既存のYOLOv5をファインチューニングした四コマ漫画検出特化モデル「YOLOv5_FPC」の開発、AIモデル評価、大規模推論、データベース構築、公開サービス実装まで、AIワークフロー全体を一貫して設計・実装しました。
 
-![掲載論文のタイトルページ](assets/paper-title.jpg)
+![掲載論文のタイトルページ](assets/paper-title.png)
 
 **論文:** [Journal of Open Humanities Data - Automatic Detection of Four-Panel Cartoon in Large-Scale Korean Digitized Newspapers using Deep Learning](https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.205)
 
