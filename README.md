@@ -8,7 +8,7 @@
 
 - **Problem:** Four-panel cartoons were embedded inside tens of thousands of historical newspaper scans and could not be searched or curated at archive scale by hand.
 - **What I built:** A labeled dataset, a YOLOv5 model adapted to 4x1 and 2x2 cartoon layouts, a batch detector, and curated metadata that linked detections back to archive pages.
-- **Result:** The model was applied to **47,777** newspaper images and found **1,040** cartoon objects in **1,035** files. The work supported a public archive service and the commercially published book *Meongteongguri*, which I co-authored and which was selected for **2025 Sejong Books (General Reading)**.
+- **Result:** The model was applied to **47,777** newspaper images and found **1,040** cartoon objects in **1,035** files. The work supported a public archive service and the commercially published book *Meongteongguri*, to which I contributed deep learning technology development and which was selected for **2025 Sejong Books (General Reading)**.
 - **My role:** I led problem definition, archive collection, labeling, model training and evaluation, large-scale inference, metadata/database work, the reusable detector, analysis, visualization, and first-author writing.
 - **Review or run:** Read the [paper](https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.205), inspect the [public datasets and service links](#links), or run the [YOLOv5_FPC demo](src/yolov5_fpc_inference_demo.py).
 
@@ -16,12 +16,12 @@
 
 **Archive scans → AI detection and structured data → public content service → commercial book publication → 2025 Sejong Books selection.**
 
-The business value came from making previously buried content usable. The detection pipeline provided source material and metadata for editorial review and restoration; Chosun Ilbo's teams turned the restored cartoons into a public service, and the wider project also produced a book for the retail market. I led the AI and data workflow and participated in the book as a co-author.
+The business value came from making previously buried content usable. The detection pipeline provided source material and metadata for editorial review and restoration; Chosun Ilbo's teams turned the restored cartoons into a public service, and the wider project also produced a book for the retail market. I led the AI and data workflow and contributed deep learning technology development to the book.
 
 | Business outcome | Evidence |
 | --- | --- |
 | A public service built from archive content | Chosun Ilbo News Library released **744 restored installments** of *Meongteongguri*; [external reporting](https://www.journalist.or.kr/news/article.html?no=56909) describes the handoff from deep-learning extraction to service development. |
-| A commercial publishing product | *Meongteongguri* was published by **The Soup (더숲)** on **December 31, 2024**; the [book listing](https://www.yes24.com/product/goods/136557329) identifies me among its co-authors. |
+| A commercial publishing product | *Meongteongguri* was published by **The Soup (더숲)** on **December 31, 2024**; see the [book listing](https://www.yes24.com/product/goods/136557329) for publication details. My credited role in the book is **Deep Learning Technology Development**. |
 | Recognition and a route to library distribution | The book appears in the [official 2025 Sejong Books General Reading selection](https://kpipa.or.kr/p/g1_2/1976?page=1&sca=%EA%B2%B0%EA%B3%BC%EA%B3%B5%EA%B3%A0), in **History / Geography / Tourism**. The program supports purchases and distribution of selected books to libraries. |
 
 [See the service screenshots, publication material, and official Sejong Books selection evidence below.](#publication-and-business-impact)
@@ -53,7 +53,7 @@ The project was conducted as an **R&D industry collaboration with Chosun Ilbo Me
 | Archive scope | 47,777 digitized Chosun Ilbo newspaper JPG images from 1920-1940 |
 | Detection output | 1,040 four-panel cartoon objects in 1,035 image files |
 | Model result | F1-confidence score of 0.97 at confidence threshold 0.708 |
-| Business impact | Public archive service, commercial book publication as a co-author, and 2025 Sejong Books selection (General Reading) |
+| Business impact | Public archive service, commercial book publication with a credited contribution in deep learning technology development, and 2025 Sejong Books selection (General Reading) |
 
 ## Business-First Positioning
 
@@ -193,7 +193,7 @@ For the media partner, the pipeline created a way to reuse its existing archive 
 
 ### Commercial Publication: From Archive Content to a Book
 
-The broader project also produced **the commercially published book *Meongteongguri* (멍텅구리)**, in which I participated as a co-author. Published by **The Soup (더숲)** on **December 31, 2024**, the book is available through [retail booksellers](https://www.yes24.com/product/goods/136557329) (ISBN **9791194273080**). The connection to business is concrete: archive discovery and restoration supplied material that could be edited and packaged as a publishing product for paying readers.
+The broader project also produced **the commercially published book *Meongteongguri* (멍텅구리)**, to which I contributed **deep learning technology development**. Published by **The Soup (더숲)** on **December 31, 2024**, the book is available through [retail booksellers](https://www.yes24.com/product/goods/136557329) (ISBN **9791194273080**). The connection to business is concrete: archive discovery and restoration supplied material that could be edited and packaged as a publishing product for paying readers.
 
 The research-to-product outcome depended on collaboration: AI detection made source material discoverable, editorial restoration and interpretation made it readable, and publishing and service teams brought the content to readers.
 
@@ -245,15 +245,15 @@ These reader responses add a public-facing dimension to the project's business i
 
 ### 2025 Sejong Books Selection
 
-***Meongteongguri* was selected for the 2025 Sejong Books program, General Reading category (History / Geography / Tourism).** The title, ISBN, publisher, and co-authors appear in the list attached to the [official selection announcement](https://kpipa.or.kr/p/g1_2/1976?page=1&sca=%EA%B2%B0%EA%B3%BC%EA%B3%B5%EA%B3%A0).
+***Meongteongguri* was selected for the 2025 Sejong Books program, General Reading category (History / Geography / Tourism).** The title, ISBN, publisher, and publication credits appear in the list attached to the [official selection announcement](https://kpipa.or.kr/p/g1_2/1976?page=1&sca=%EA%B2%B0%EA%B3%BC%EA%B3%B5%EA%B3%A0).
 
 ![Official 2025 Sejong Books General Reading selection list, page 7, highlighting Meongteongguri in History / Geography / Tourism with ISBN 9791194273080, The Soup publisher, and publication details](assets/meongteongguri-sejong-books-2025.png)
 
-*Official selection list, page 7, History / Geography / Tourism, entry 14. The highlighted row identifies the book, publisher, ISBN, and co-authors.*
+*Official selection list, page 7, History / Geography / Tourism, entry 14. The highlighted row identifies the book, publisher, ISBN, and publication credits.*
 
 **What is Sejong Books?** It is a Korean national publishing-support program run by the **Publication Industry Promotion Agency of Korea (KPIPA)**. Expert reviewers select books, and the program supports their purchase and distribution to libraries and other reading institutions. For this project, selection adds external recognition and a route to institutional readership to an already published product. [KPIPA explains the program and distribution process in its 2025 announcement.](https://www.kpipa.or.kr/p/g1_5/971?page=1&sod=desc&sop=and&sst=wr_datetime)
 
-> **ビジネスインパクト:** AIによる資料発掘とデータ整備が、公開アーカイブサービス、共著書の商業出版、2025年「世宗図書（セジョン図書）」教養部門への選定へとつながりました。
+> **ビジネスインパクト:** AIによる資料発掘とデータ整備が、公開アーカイブサービス、書籍の商業出版（私の担当はディープラーニング技術開発）、2025年「世宗図書（セジョン図書）」教養部門への選定へとつながりました。
 
 ## Public Data and Copyright Note
 
@@ -269,7 +269,7 @@ The research was conducted as a KAIST master's R&D industry project with Chosun 
 - Journal indexing: [JOHD About page](https://openhumanitiesdata.metajnl.com/about)
 - Public service: [Chosun Ilbo News Library - Meongteongguri four-panel cartoons](https://archive.chosun.com/cartoon/toon_comics.html)
 - Media coverage: [Journalists Association of Korea article](https://www.journalist.or.kr/news/article.html?no=56909)
-- Commercial book: [Meongteongguri — publication details and co-authors](https://www.yes24.com/product/goods/136557329)
+- Commercial book: [Meongteongguri — publication details](https://www.yes24.com/product/goods/136557329)
 - 2025 Sejong Books selection: [KPIPA General Reading selection announcement and title list](https://kpipa.or.kr/p/g1_2/1976?page=1&sca=%EA%B2%B0%EA%B3%BC%EA%B3%B5%EA%B3%A0)
 - About Sejong Books: [KPIPA's 2025 program and distribution announcement](https://www.kpipa.or.kr/p/g1_5/971?page=1&sod=desc&sop=and&sst=wr_datetime)
 - Metadata dataset DOI: [10.7910/DVN/DFVZWE](https://doi.org/10.7910/DVN/DFVZWE)

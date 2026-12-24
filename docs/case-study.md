@@ -43,7 +43,7 @@ The final pipeline processed 47,777 JPG images and identified 1,040 FPC objects 
 
 The project also included a YOLOv5_FPC Detector script on Google Colab. This lowered the barrier for other users by handling dependency installation, model weight download, ZIP upload, detection execution, and output packaging in a browser-based environment.
 
-The business outcome extended beyond research publication. The work connected to Chosun Ilbo's public archive service, received external media coverage, and supported book/IP business output through the publication of *Meongteongguri*, where I participated as a co-author.
+The business outcome extended beyond research publication. The work connected to Chosun Ilbo's public archive service, received external media coverage, and supported book/IP business output through the publication of *Meongteongguri*, to which I contributed deep learning technology development.
 
 ## Why It Matters as a Data Science and AI Case Study
 
